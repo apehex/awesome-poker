@@ -117,6 +117,8 @@ Host environments similar to online playing plateforms, often without gui. They 
   ![C Language][c-badge]
   ![C++ Language][cplusplus-badge]
   ![Open Source Love][open-source-badge]
+- [PokerEFX Replayer](https://pokerefx.com/en/replayer/) - Free in-browser hand replayer for PokerStars, GGPoker, 888poker, partypoker, ACR and Winamax hand histories.
+  ![NLHM][nlhm-badge]
 - [PokerTracker 4](https://www.pokertracker.com/) - All-round tool, with tracking, HUD, replaying and more.
 - [QuickOdds](https://github.com/sangaman/quickodds) - Replay and analyse your hand history.
   ![NLHM][nlhm-badge]
@@ -220,6 +222,9 @@ Host environments similar to online playing plateforms, often without gui. They 
   ![Open Source Love][open-source-badge]
 
 ## Poker Coaching
+
+- [PokerEFX](https://pokerefx.com/en/) - Free tournament study site: GTO preflop charts (1-100bb; ChipEV, ICM, PKO, bubble), a solver-graded simulator, a push/fold trainer and an ICM calculator. English and Spanish.
+  ![NLHM][nlhm-badge]
 
 ## Poker Community
 
