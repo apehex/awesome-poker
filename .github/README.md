@@ -89,6 +89,11 @@ Host environments similar to online playing plateforms, often without gui. They 
   ![NLHM][nlhm-badge]
   ![Python Language][python-badge]
   ![Open Source Love][open-source-badge]
+- [TabletopCardEngine](https://github.com/DigitalAbsurd/TabletopCardEngine) - Texas Hold'em cash-game engine for .NET: betting rules, side pots, showdown and persistence.
+  ![NLHM][nlhm-badge]
+  ![LHM][lhm-badge]
+  ![C# Language][csharp-badge]
+  ![Open Source Love][open-source-badge]
 
 ### Hand Equity Calculators
 
