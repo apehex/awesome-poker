@@ -221,6 +221,8 @@ Host environments similar to online playing plateforms, often without gui. They 
 
 ## Poker Coaching
 
+- [Suited Fours](https://suitedfours.com) - iPhone app that grades each decision in hands you played, in plain words. Paid, free trial.
+
 ## Poker Community
 
 ### Forums
