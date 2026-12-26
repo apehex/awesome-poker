@@ -18,7 +18,6 @@ A curated directory of resources for players, researchers, and developers: rules
 - [Community and media][section-community]
 - [Integrity and policies][section-integrity]
 - [Contributing][section-contributing]
-- [Credits][section-credits]
 - [License][section-license]
 
 ## Games and rules
@@ -203,7 +202,7 @@ Implementations, released strategies, and research systems have different access
 
 ## Contributing
 
-Suggest additions or corrections through an issue or pull request. Give each resource one primary home, use a short factual description, and link its official site or repository. Include material limits on game coverage, access, or availability, and distinguish original systems from reproductions. Keep reference definitions alphabetized at the bottom.
+Suggest additions or corrections through an issue or pull request. Give each resource one primary home, use a short factual description, and link its official site or repository. Include material limits on game coverage, access, or availability. Keep URLs alphabetized at the bottom.
 
 ## License
 
