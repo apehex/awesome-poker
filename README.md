@@ -1,294 +1,340 @@
-# Awesome Poker [![Awesome][awesome-badge]][awesome-link]
+# Awesome Poker
 
-> A curated list of awesome poker tools, bots, lessons, streaming and analyses :clubs: :diamonds: :hearts: :spades:
+A curated directory of resources for players, researchers, and developers: rules, strategy, software, data, training, and research.
 
-The most awesome tools & resources to improve your poker game!
+## Contents
 
-## Table of Contents
+- [Games and rules][section-games]
+- [Theory and strategy][section-theory]
+- [Engines and environments][section-engines]
+- [Data and formats][section-data]
+- [Hand evaluation and equity][section-equity]
+- [Solvers and solutions][section-solvers]
+- [Agents][section-agents]
+- [Benchmarks and competitions][section-benchmarks]
+- [Review and analysis][section-review]
+- [Learning and practice][section-learning]
+- [Operations and economics][section-operations]
+- [Community and media][section-community]
+- [Integrity and policies][section-integrity]
+- [Contributing][section-contributing]
+- [Credits][section-credits]
+- [License][section-license]
 
-- [Poker Data](#poker-data)
-  - [Hand Logs](#hand-logs)
-- [Poker Tools](#poker-tools)
-  - [Automated Table Interaction](#automated-table-interaction)
-  - [Casinos](#casinos)
-  - [Frameworks](#frameworks)
-  - [Hand Equity Calculators](#hand-equity-calculators)
-  - [Hand History Scraping and Browsing](#hand-history-scraping-and-browsing)
-  - [Trackers and HUDs](#trackers-and-huds)
-- [Poker Bots](#poker-bots)
-  - [Bot Competitions and Challenges](#bot-competitions-and-challenges)
-  - [AI Programs](#bot-programs)
-    - [Leduc Hold'em](#leduc-holdem)
-    - [No-Limit Hold'em](#no-limit-holdem)
-    - [Similar Games](#similar-games)
-- [Poker Coaching](#poker-coaching)
-- [Poker Community](#poker-community)
-  - [Forums](#forums)
-  - [Research Groups](#research-groups)
-- [Poker and Gaming Papers](#poker-and-gaming-papers)
-- [Other Awesome Lists](#other-awesome-lists)
-- [Contribute](#contribute)
-- [Credits](#credits)
-- [License](#license)
+## Games and rules
 
-## Poker Data
+- [PokerKit documentation][pokerkit-docs] — Rules and examples for Hold’em, Omaha, stud, draw, lowball, short deck, and custom variants.
+- [Tournament Directors Association rules][tda-rules] — Tournament rules, recommended procedures, and illustrated rulings.
 
-### Hand Logs
+## Theory and strategy
 
-- [ACPC Match Logs](http://www.computerpokercompetition.org/downloads/) - Hand history of every bot match in the ACPC ; all the cards are revealed.
-  ![NLHM][nlhm-badge]
-  ![Open Source Love][open-source-badge]
+- [Alberta research publications][alberta-publications] — Foundational work on strategy computation, imperfect-information games, abstraction, and agent evaluation.
+- [Modern Poker Theory][modern-poker-theory] — Michael Acevedo’s book on game theory and its application to no-limit Hold’em; available from the publisher.
 
-## Poker Tools
+## Engines and environments
 
-### Automated Table Interaction
+### Simulation and research frameworks
 
-- [Dickreuter's Python Poker Bot](https://github.com/dickreuter/Poker) – Bot for Pokerstars & Partypoker, powered by GA & MCMC.
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [OpenHoldem OpenScrape](https://github.com/OpenHoldem/openholdembot/tree/master/OpenScrape) - Well rounded open source poker bot.
-  ![NLHM][nlhm-badge]
-  ![PLO][plo-badge]
-  ![C Language][c-badge]
-  ![C++ Language][cplusplus-badge]
-  ![Open Source Love][open-source-badge]
+- [OpenSpiel][open-spiel] — Environments and algorithms for game-theoretic learning and search, including several poker implementations; Apache-2.0.
+- [PokerKit][pokerkit] — Python library for multi-variant simulation, hand evaluation, and hand-history processing; MIT.
+- [PokerRegion][pokerregion] — Python framework with cards, ranges, and hand-history parsing.
+- [PokerRL][pokerrl] — Framework for multi-agent reinforcement learning and evaluation, used by several neural CFR implementations; MIT.
+- [RLCard][rlcard] — Card-game reinforcement-learning environments and baseline agents, including Leduc and Hold’em; MIT; accompanying [paper][rlcard-paper].
 
-### Casinos
+### Match servers
 
-Host environments similar to online playing plateforms, often without gui. They regulate the matches matches between remote clients players (be it bots or human players).
+- [ACPC server][acpc-server] — Match server and game definitions used by the Annual Computer Poker Competition.
+- [MIT Pokerbots engine][mit-engine] — Competition engine; check the supported rules against the relevant competition year.
 
-- [ACPC Server Code](https://github.com/ethansbrown/acpc/tree/master/project_acpc_server) - The automated host of the Annual Computer Poker Competition.
-  ![2 players][2-player]
-  ![NLHM][nlhm-badge]
-  ![C Language][c-badge]
-  ![Open Source Love][open-source-badge]
-- [MIT Pokerbots Engine](https://github.com/mitpokerbots/engine) - Host service for the MIT Pokerbots Competitions.
-  ![any players][any-player]
-  ![NLHM][nlhm-badge]
-  ![C Language][cplusplus-badge]
-  ![Java Language][java-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [PokerRL](https://github.com/EricSteinberger/PokerRL) - Framework for Multi-Agent Deep Reinforcement Learning in Poker.
-  ![any players][any-player]
-  ![Leduc HM][leduchm-badge]
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [RLCard](https://github.com/datamllab/rlcard) - RLCard is a toolkit for Reinforcement Learning (RL) in card games.
-  ![any players][any-player]
-  ![Leduc HM][leduchm-badge]
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
+## Data and formats
 
-### Frameworks
+### Standards and histories
 
-- [PokerRegion](https://github.com/pokerregion/poker) - All around poker framework.
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
+- [ACPC match logs][acpc-logs] — Historical competition hand logs with revealed cards; availability of the original download endpoint is unverified.
+- [PHH dataset][phh-dataset] — Multi-variant hand histories, including historical online data and notable hands; collection dates and provenance vary by corpus.
+- [Poker Hand History format][phh-standard] — Human-readable, machine-parseable notation across variants; accompanying [paper][phh-paper].
 
-### Hand Equity Calculators
+### Training data and model artifacts
 
-- [Eval7](https://github.com/julianandrews/pyeval7) - Hand evaluator and range equity calculator.
-  ![NLHM][nlhm-badge]
-  ![C Language][c-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [Poker-Eval](https://www.codeproject.com/Articles/12279/Fast-Texas-Holdem-Hand-Evaluation-and-Analysis) - Fast hand evaluator.
-  ![NLHM][nlhm-badge]
-  ![C Language][c-badge]
-  ![Open Source Love][open-source-badge]
-- [Poker Odds](https://github.com/CookPete/poker-odds) - Lightweight hand evaluator.
-  ![NLHM][nlhm-badge]
-  ![Js Language][javascript-badge]
-  ![Open Source Love][open-source-badge]
-- [PokerTracker 4](https://www.pokertracker.com/) - All-round tool, with tracking, HUD, replaying and more.
-  ![NLHM][nlhm-badge]
-  ![PLO][plo-badge]
+- [PokerBench dataset][pokerbench-data] — Solver-labeled preflop and postflop scenarios with training and evaluation splits; see its benchmark entry for methodology.
+- [SHARINGAN-2 weights][sharingan-weights] — Released six-player strategy artifacts for Poker Sharingan, a community reproduction with disclosed limitations.
 
-### Hand History Scraping and Browsing
+## Hand evaluation and equity
 
-- [OpenHoldem OHReplay](https://github.com/OpenHoldem/openholdembot/tree/master/OHReplay) - The history analysis tool behind OpenHoldem bot.
-  ![NLHM][nlhm-badge]
-  ![PLO][plo-badge]
-  ![C Language][c-badge]
-  ![C++ Language][cplusplus-badge]
-  ![Open Source Love][open-source-badge]
-- [PokerTracker 4](https://www.pokertracker.com/) - All-round tool, with tracking, HUD, replaying and more.
-- [QuickOdds](https://github.com/sangaman/quickodds) - Replay and analyse your hand history.
-  ![NLHM][nlhm-badge]
-  ![PLO][plo-badge]
-  ![C# Language][csharp-badge]
-  ![Open Source Love][open-source-badge]
+- [eval7][eval7] — Python/Cython hand evaluation, range parsing, and equity calculation for Hold’em.
+- [Flopzilla][flopzilla] — Proprietary range and board analysis application with equity calculations and GTO+ integration.
+- [PH Evaluator][ph-evaluator] — Efficient hand-ranking implementation with seven-card and Omaha support.
+- [Poker-Eval article][poker-eval] — Historical implementation article about fast Hold’em hand evaluation.
+- [Poker Odds][poker-odds] — JavaScript hand evaluation and odds calculation library.
+- [rust_poker][rust-poker] — Rust library for hand evaluation, indexing, and exact or sampled range equity; MIT.
 
-### Trackers and HUDs
+## Solvers and solutions
 
-- [PokerTracker 4](https://www.pokertracker.com/) - All-round tool, with tracking, HUD, replaying and more.
+Solvers calculate strategies for specified rules, ranges, and action trees; solution libraries provide previously calculated strategies. Neither capability alone establishes complete-agent strength.
 
-## Poker Bots
+### Open-source implementations
 
-### Bot Competitions and Challenges
+- [postflop-solver][postflop-solver] — Rust postflop solving library with [browser][wasm-postflop] and [desktop][desktop-postflop] interfaces; AGPL; development suspended in October 2023.
+- [TexasSolver][texassolver] — C++ solver for Hold’em and short deck with strategy export; repository declares AGPL-3.0.
 
-- [Annual Computer Poker Competition](http://www.computerpokercompetition.org/) - Competition in NLHM held every year at the [AAAI](http://www.aaai.org/Conferences/AAAI/aaai.php).
-  ![NLHM][nlhm-badge]
-- [Brains vs AI](https://www.riverscasino.com/pittsburgh/BrainsVsAI/) - Competition held by the Pittsburgh Rivers Casino, in 2015 and 2017.
-- [MIT Pokerbots Competition](https://pokerbots.org/) - Yearly competition held in MIT, behind closed doors.
-  ![NLHM][nlhm-badge]
+### Proprietary applications and services
 
-### AI Programs
+- [GTO+][gto-plus] — Heads-up postflop solver with configurable trees, analysis, and batches of solved boards.
+- [GTO Wizard][gto-wizard] — Hosted solution libraries and custom solving, integrated with hand review, practice, and strategy instruction.
+- [HoldemResources Calculator][hrc] — Tournament and cash analysis with preflop and postflop solving.
+- [ICMIZER][icmizer] — Preflop tournament solver with payout and bounty models, hand review, and training; its product family also includes Postflopizer.
+- [MonkerSolver][monkersolver] — Hold’em and Omaha solver supporting multiple players and customizable betting trees.
+- [PioSOLVER][piosolver] — Local Hold’em solver for configurable strategy analysis.
+- [Simple Poker][simple-poker] — Product family covering postflop, three-way, Omaha, and training applications.
+- [TexasSolver GPU][texassolver-gpu] — Local GPU solving, node locking, batch analysis, and practice; vendor offers free personal use, which does not establish an open-source release.
 
-#### Leduc Hold'em
+### Algorithms and research
 
-- [(Single) Deep CFR](https://github.com/EricSteinberger/Deep-CFR) - A scalable implementation of Deep CFR and its successor Single Deep CFR (SD-CFR).
-  ![2 players][2-player]
-  ![Leduc HM][leduchm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [DeepStack](https://github.com/lifrordi/DeepStack-Leduc) - First (academic) AI agent to beat professional players.
-  ![2 players][2-player]
-  ![Leduc HM][leduchm-badge]
-  ![Lua Language][lua-badge]
-  ![C Language][c-badge]
-  ![Open Source Love][open-source-badge]
-- [NFSP](https://github.com/EricSteinberger/Neural-Fictitous-Self-Play) - A self improving agent based on "Neural Fictitous Self-Play".
-  ![2 players][2-player]
-  ![Leduc HM][leduchm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [RLCard](https://github.com/datamllab/rlcard) - RLCard has CFR, DQN & NFSP agents built-in!
-  ![any players][any-player]
-  ![Leduc HM][leduchm-badge]
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
+- [Deep CFR and Single Deep CFR][deep-cfr-code] — Neural regret-minimization implementations with the [Deep CFR][deep-cfr-paper] and [Single Deep CFR][sd-cfr-paper] papers.
+- [Deep Predictive Discounted CFR][deep-predictive-cfr] — Research on model-free neural approximation of advanced CFR variants with variance reduction.
+- [DREAM][dream-paper] — Deep regret minimization with advantage baselines and model-free learning.
+- [Dynamic Discounted CFR][ddcfr-paper] — Learned iteration-discounting schedules for equilibrium computation; accompanying [code][ddcfr-code].
+- [Hyperparameter schedules][hyperparameter-schedules] — Training-free schedules that accelerate CFR variants; revised for AAAI 2026.
+- [Real-Time Parallel CFR][parallel-cfr] — Research on CPU/GPU pipelines combining depth-limited solving, pruning, abstraction, and neural leaf evaluation.
 
-#### No-Limit Hold'em
+## Agents
 
-- [Cepheus](http://poker.srv.ualberta.ca/) - Bot made by the UA CPRG ; you can query and play it.
-  ![2 players][2-player]
-  ![NLHM][nlhm-badge]
-- [Clever Piggy](http://www.cleverpiggy.com/limitbot) - Bot made by Allen Cunningham ; you can play it.
-  ![2 players][2-player]
-  ![LHM][lhm-badge]
-- [DeepHoldem](https://github.com/happypepper/DeepHoldem) - Implementation of DeepStack for NLHM, extended from DeepStack-Leduc
-  ![any players][any-player]
-  ![NLHM][nlhm-badge]
-  ![Lua Language][lua-badge]
-  ![Open Source Love][open-source-badge]
-- [DeepStack](https://www.deepstack.ai/) - Latest bot from the UA CPRG.
-  ![2 players][2-player]
-  ![NLHM][nlhm-badge]
-- [Dickreuter's Python Poker Bot](https://github.com/dickreuter/Poker) – Bot for Pokerstars & Partypoker, powered by GA & MCMC.
-  ![any players][any-player]
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [Hibiscus Biscuit](http://cleverpiggy.com/nlbot) - Bot made by Allen Cunningham ; you can play it.
-  ![2 players][2-player]
-  ![LHM][lhm-badge]
-- [Libratus](https://en.wikipedia.org/wiki/Libratus) - Bot made by the CMU group, which beat professionals in heads up ; not disclosed.
-  ![2 players][2-player]
-  ![NLHM][nlhm-badge]
-- [OpenHoldem Bot](https://github.com/OpenHoldem/openholdembot) - Well rounded open source poker bot ; can interact with online platforms.
-  ![any players][any-player]
-  ![NLHM][nlhm-badge]
-  ![PLO][plo-badge]
-  ![C Language][c-badge]
-  ![C++ Language][cplusplus-badge]
-  ![Open Source Love][open-source-badge]
-- [Pluribus](https://ai.facebook.com/blog/pluribus-first-ai-to-beat-pros-in-6-player-poker/) - The first bot to beat 6-player poker, from Facebook.
-  ![6 players][6-player]
-  ![NLHM][nlhm-badge]
-- [RLCard](https://github.com/datamllab/rlcard) - RLCard has CFR, DQN & NFSP agents built-in!
-  ![any players][any-player]
-  ![Leduc HM][leduchm-badge]
-  ![NLHM][nlhm-badge]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
-- [Sartre](https://web.archive.org/web/20180130155605/https://www.cs.auckland.ac.nz/poker/) - A case based AI.
-  ![2 players][2-player]
-  ![NLHM][nlhm-badge]
+Implementations, released strategies, and research systems have different access and evidence. Historical results apply to the tested game and conditions.
 
-### Similar Games
+### Specialized systems and reproductions
 
-- [DouZero](https://github.com/kwai/DouZero) - DouZero is a reinforcement learning framework for [DouDizhu](https://en.wikipedia.org/wiki/Dou_dizhu).
-  ![any players][any-player]
-  ![Python Language][python-badge]
-  ![Open Source Love][open-source-badge]
+- [AlphaNLHoldem][alpha-nl-holdem] — Unofficial AlphaHoldem-inspired self-play implementation with linked checkpoints; uses a 50-big-blind heads-up RLCard game.
+- [DecisionHoldem][decisionholdem] — Heads-up no-limit agent combining a blueprint with safe depth-limited solving; public code and [paper][decisionholdem-paper]; required artifact downloads need separate verification.
+- [DeepHoldem][deepholdem] — Community implementation extending DeepStack-Leduc toward no-limit Hold’em; distinct from the original DeepStack system.
+- [DeepStack-Leduc][deepstack-leduc] — Public implementation for the small Leduc research game; does not constitute a release of the full Hold’em agent.
+- [Neural Fictitious Self-Play][nfsp-code] — Neural self-play implementation for research games; accompanying [paper][nfsp-paper].
+- [Pluribus reproduction][pluribus-reproduction] — Six-player engineering reproduction with documented implementation gaps; does not claim to match the original system’s strength.
+- [Poker Sharingan][sharingan] — Pluribus-method reproduction with released six-player artifacts and evaluation tooling; maintainers disclose profitable attacks and do not claim demonstrated superhuman play.
+- [ReBeL][rebel] — Public-belief-state self-play and search research; archived implementation covers Liar’s Dice rather than the paper’s full Hold’em agent.
+- [StratFormer][stratformer] — Transformer-based opponent modeling and exploitation research evaluated on Leduc.
+- [Student of Games][student-of-games] — Search, learning, and game-theoretic reasoning across perfect- and imperfect-information games; published research system.
+- [Supremus][supremus] — Research system combining improved counterfactual value networks with continual resolving.
 
-## Poker Coaching
+### Language-model agents and hybrids
 
-## Poker Community
+- [PokerGPT][pokergpt] — Research on instruction-tuned language models for multiplayer Hold’em.
+- [PokerSkill][pokerskill] — Structured expert-written skills and context selection for language-model agents; accompanying [paper][pokerskill-paper].
+- [SpinGPT][spingpt] — Specialized language-model research for Spin & Go using expert decisions and solver-generated training data.
+- [When Not to Exploit][when-not-to-exploit] — Research on opponent memory, solver priors, and confidence-gated exploitation, including limitations against adaptive opponents and in multiway play.
 
-### Forums
+### Historical systems
 
-- [Two Plus Two](https://forumserver.twoplustwo.com/) - Forum to discuss anything poker and more, still alive.
+- [Cepheus][cepheus] — System that essentially solved heads-up limit Hold’em; see the [Alberta research archive][alberta-publications] for its scientific context.
+- [Clever Piggy][clever-piggy] — Historical limit Hold’em demo; current availability is unverified.
+- [DeepStack][deepstack] — Heads-up no-limit research system combining continual resolving and learned counterfactual values; [paper][deepstack-paper].
+- [Hibiscus Biscuit][hibiscus-biscuit] — Historical no-limit Hold’em demo; current availability is unverified.
+- [Libratus][libratus] — Heads-up no-limit research system that defeated professionals; related [subgame-solving paper][libratus-paper].
+- [Pluribus][pluribus] — Original six-player no-limit research system; its code and strategy were not released; see the [paper][pluribus-paper].
+- [Sartre][sartre] — Historical case-based agent; Auckland’s [project page][auckland-projects] describes its heads-up limit Hold’em web app.
 
-### Research Groups
+### Table interaction frameworks
 
-- [Computer Poker Research Group](http://poker.cs.ualberta.ca/) - Made the agents Loki, Poki, PsOpti, Vexbot, Hyperborean, Polaris, Cepheus and DeepStack ; located at the University of Alberta.
-- [Game AI Group](https://www.cs.auckland.ac.nz/research/gameai/projects.php) - Made Sartre ; located at the University of Auckland.
-- [School of Computer Science](https://www.cs.cmu.edu) - Made Claudica and Libratus ; located at the Carnegie Mellon University.
+- [Dickreuter’s Python bot][dickreuter] — Table recognition and automated decision-making project using Monte Carlo equity and genetic optimization.
+- [OpenHoldem][openholdem] — Hold’em/Omaha automation framework including OpenScrape table recognition and OHReplay history tooling.
 
-## Poker and Gaming Papers
+### Adjacent-game research
 
-- [Deep CFR](https://arxiv.org/pdf/1811.00164.pdf) - E. Steinberger, "Deep Counterfactual Regret Minimization", arXiv 2019.
-- [DeepStack study](https://www.deepstack.ai/s/DeepStack.pdf) - Joint study that led to the [DeepStack agent](https://github.com/lifrordi/DeepStack-Leduc).
-- [DouZero paper](https://github.com/kwai/DouZero) - Zha, Daochen, et al. "DouZero: Mastering DouDizhu with Self-Play Deep Reinforcement Learning." arXiv 2021.
-- [DREAM paper](https://arxiv.org/pdf/2006.10410.pdf) - E. Steinberger, A. Lerer, N. Brown, "Deep Regret Minimization with Advantage Baselines and Model-free Learning", arXiv 2020.
-- [Libratus study](https://www.cs.cmu.edu/~noamb/papers/17-arXiv-Subgame.pdf) - Study realised by the CMU exposing part of the Libratus bot ; published at the NIPS 2017.
-- [NFSP paper](https://arxiv.org/pdf/1603.01121.pdf) - J. Heinrich, D. Silver, "Deep Reinforcement Learning from Self-Play in Imperfect-Information Games", arXiv 2016.
-- [RLCard paper](https://github.com/datamllab/rlcard) - Zha, Daochen, et al. "RLCard: A Platform for Reinforcement Learning in Card Games." IJCAI. 2020.
-- [Single Deep CFR](https://arxiv.org/pdf/1901.07621.pdf) - Eric Steinberger, "Single Deep Counterfactual Regret Minimization", arXiv 2019.
-- [Superhuman AI for multiplayer poker](https://science.sciencemag.org/content/early/2019/07/10/science.aay2400) - Paper on the Pluribus agent ; published in Science on July 2019.
+- [DouZero][douzero] — Self-play reinforcement learning for DouDizhu, a different card game; useful as an adjacent research framework with an accompanying paper.
 
-## Other Awesome Lists
+## Benchmarks and competitions
 
-* [awesome-awesome](https://github.com/emijrp/awesome-awesome)
-* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness)
-* [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
-* [The Warren](https://github.com/torchhound/warren)
+### Benchmarks
 
-## Contribute
+- [GTO Wizard Benchmark][gto-benchmark] — Heads-up evaluation against a specialist reference agent with variance reduction; V1 closed on 18 December 2026; final results and [methodology][gto-benchmark-paper] remain available.
+- [Kaggle Game Arena][kaggle-poker] — Tool-free heads-up language-model cross-play with duplicate deals and published evaluation methodology.
+- [PokerBench][pokerbench] — AAAI 2025 solver-labeled decision benchmark with a public dataset; see the [paper][pokerbench-paper] for evaluation scope.
+- [Pokr AI benchmark][pokr-benchmark] — Separate composite-quiz suite with stored strategy-quality and expected-value scoring; independent of the AAAI PokerBench project.
+- [Vals Poker Agent][vals-poker] — Ten-seat language-model cross-play with TrueSkill and cost reporting; the inspected results are a December 2025 snapshot.
 
-Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
+### Evaluation methods
 
-## Credits
+- [AIVAT][aivat] — Variance-reduction method using value estimates and known agent strategies to improve evaluation in imperfect-information games.
+- [OpenSpiel evaluation tools][open-spiel-evaluation] — Exploitability and Nash-convergence implementations for games where the necessary traversals are tractable.
 
-This project was initially created with [Cookiecutter][cookiecutter] and the custom [cookiecutter-awesome][cookiecutter-awesome] :cookie:
+### Competitions and challenges
+
+- [Annual Computer Poker Competition][acpc] — Historical competition series and source of match protocols and logs; current availability of the original website is unverified.
+- [Brains vs. AI][brains-vs-ai] — Historical human–machine challenges involving Claudico and Libratus; linked through the researcher’s account.
+- [MIT Pokerbots][mit-pokerbots] — Student programming competition using a different game variant by year; consult the relevant rules before comparing agents.
+
+## Review and analysis
+
+- [Hand2Note][hand2note] — Proprietary hand database, replay, and statistical analysis software, including population-analysis workflows.
+- [Holdem Manager 3][holdem-manager] — Proprietary hand tracking, replay, reports, and HUD software.
+- [PokerTracker 4][pokertracker] — Proprietary hand-history database with replay, statistics, leak finding, and HUD features.
+- [QuickOdds][quickodds] — Open-source hand-history scraping and street-by-street odds analysis project.
+
+## Learning and practice
+
+- [D&B Poker][d-and-b] — Publisher of strategy, mixed-game, tournament, and mental-game books and learning material.
+- [DTO][dto] — Proprietary cash and tournament strategy exploration and practice tools.
+- [Run It Once][run-it-once] — Coaching, play-and-explain videos, community discussion, and training across several formats.
+- [Upswing][upswing] — Strategy courses and guided learning, including the Lab curriculum.
+
+## Operations and economics
+
+- [Hendon Mob][hendon-mob] — Live tournament events, results, and player records; recorded cashes do not represent net profit.
+- [PrimeDope][primedope] — Free tools for variance, bankroll simulation, rake comparison, and tournament-equity calculations.
+
+## Community and media
+
+### Research groups and discussion
+
+- [Alberta Computer Poker Research Group][alberta] — Historical research archive spanning early agents, Cepheus, DeepStack, and evaluation methods.
+- [Auckland Game AI Group][auckland] — Case-based reasoning and game-AI projects, including Sartre.
+- [Carnegie Mellon School of Computer Science][cmu] — Institutional home of research that produced Claudico and Libratus.
+- [Toronto Computer Poker Research Group][toronto] — Research and tools including PokerKit, PHH, and datasets.
+- [Two Plus Two][two-plus-two] — Forums covering strategy, software, research discussion, and the wider community.
+
+### Broadcasts and archives
+
+- [PokerGO][pokergo] — Proprietary subscription service with tournament broadcasts and archived shows.
+
+## Integrity and policies
+
+- [GGPoker Security and Ecology Policy][gg-policy] — Network rules concerning real-time assistance, automation, collusion, and auxiliary tools.
+- [GTO Wizard integrity tools][gto-integrity] — Fair-play checks and strategy-analysis services for operators.
+- [PokerStars tools and services policy][stars-policy] — Platform-specific rules distinguishing permitted tools from prohibited assistance and software restricted while the client is running.
+
+## Contributing
+
+Suggest additions or corrections through an issue or pull request. Give each resource one primary home, use a short factual description, and link its official site or repository. Include material limits on game coverage, access, or availability, and distinguish original systems from reproductions. Keep reference definitions alphabetized at the bottom.
 
 ## License
 
-[![CC0][CC0-badge]][CC0-link]
+Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [license text][license-text].
 
-To the extent possible under law, the author has waived all copyright
-and related or neighboring rights to this work. See [LICENSE](LICENSE).
-
-[awesome-badge]: https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
-[awesome-link]: https://github.com/sindresorhus/awesome
-[CC0-badge]: http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg
-[CC0-link]: https://creativecommons.org/publicdomain/zero/1.0/
+[acpc]: http://www.computerpokercompetition.org/
+[acpc-logs]: http://www.computerpokercompetition.org/downloads/
+[acpc-server]: https://github.com/ethansbrown/acpc/tree/master/project_acpc_server
+[aivat]: https://arxiv.org/abs/1612.06915
+[alberta]: https://poker.cs.ualberta.ca/
+[alberta-publications]: https://poker.cs.ualberta.ca/publications.html
+[alpha-nl-holdem]: https://github.com/bupticybee/AlphaNLHoldem
+[auckland]: https://www.cs.auckland.ac.nz/research/gameai/projects.php
+[auckland-projects]: https://www.cs.auckland.ac.nz/research/gameai/projects.php
+[brains-vs-ai]: https://noambrown.com/
+[cc0]: https://creativecommons.org/publicdomain/zero/1.0/
+[cepheus]: http://poker.srv.ualberta.ca/
+[clever-piggy]: http://www.cleverpiggy.com/limitbot
+[cmu]: https://www.cs.cmu.edu/
 [cookiecutter]: https://github.com/audreyr/cookiecutter
 [cookiecutter-awesome]: https://github.com/apehex/cookiecutter-git
-
-[c-badge]: https://img.shields.io/badge/-C-blue.svg?style=flat&logo=c&colorA=grey
-[cplusplus-badge]: https://img.shields.io/badge/-C%2B%2B-blue.svg?style=flat&logo=cplusplus&colorA=grey
-[csharp-badge]: https://img.shields.io/badge/-C%23-blue.svg?style=flat&logo=csharp&colorA=grey
-[java-badge]: https://img.shields.io/badge/-Java-blue.svg?style=flat&logo=java&colorA=grey
-[javascript-badge]: https://img.shields.io/badge/-Js-blue.svg?style=flat&logo=javascript&colorA=grey
-[lua-badge]: https://img.shields.io/badge/-Lua-blue.svg?style=flat&logo=lua&colorA=grey
-[open-source-badge]: https://img.shields.io/badge/-OS-red.svg?style=flat&logo=github&colorA=grey
-[python-badge]: https://img.shields.io/badge/-Py-blue.svg?style=flat&logo=python&colorA=grey
-
-[leduchm-badge]: https://img.shields.io/badge/-Leduc-green.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTYuNDczIDI5Ni40NzMiPjxwYXRoIGQ9Ik0xNDguMjM3IDBDNjYuMzY4IDAgLjAwMSA2Ni4zNjcuMDAxIDE0OC4yMzZzNjYuMzY3IDE0OC4yMzYgMTQ4LjIzNiAxNDguMjM2YzgxLjg2NyAwIDE0OC4yMzQtNjYuMzY3IDE0OC4yMzQtMTQ4LjIzNlMyMzAuMTA1IDAgMTQ4LjIzNyAwem0zNi43MjEgMTk5LjkyOWMtMTAuNjYzIDAtMjAuMzgtNC4wMTItMjcuNzU3LTEwLjU5My41NDggMTMuNjggMi4zNTcgMzIuMDM4IDcuODY4IDQxLjloLTMzLjY2NmM1LjUxMS05Ljg2MSA3LjMyLTI4LjIxOSA3Ljg2Ny00MS44OTctNy4zNzcgNi41NzktMTcuMDkzIDEwLjU5LTI3Ljc1NiAxMC41OS0yMy4wNTUgMC00MS43NDQtMTguNjktNDEuNzQ0LTQxLjc0NiAwLTIxLjY4NSAxNi41MzMtMzkuNTAyIDM3LjY4MS00MS41NDVhNDEuODY1IDQxLjg2NSAwIDAgMS0xLjAxOS05LjE1YzAtMjMuMDU2IDE4LjY4OS00MS43NDUgNDEuNzQ2LTQxLjc0NSAyMy4wNTUgMCA0MS43NDQgMTguNjg5IDQxLjc0NCA0MS43NDUgMCAzLjE0Mi0uMzU4IDYuMTk4LTEuMDE3IDkuMTQyIDIxLjIwMiAxLjk5IDM3Ljc5NiAxOS44MyAzNy43OTYgNDEuNTU0LjAwMSAyMy4wNTQtMTguNjg4IDQxLjc0NS00MS43NDMgNDEuNzQ1eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==
-[lhm-badge]: https://img.shields.io/badge/-LHM-green.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTYuNDczIDI5Ni40NzMiPjxwYXRoIGQ9Ik0xNDguMjM3IDBDNjYuMzY4IDAgLjAwMSA2Ni4zNjcuMDAxIDE0OC4yMzZzNjYuMzY3IDE0OC4yMzYgMTQ4LjIzNiAxNDguMjM2YzgxLjg2NyAwIDE0OC4yMzQtNjYuMzY3IDE0OC4yMzQtMTQ4LjIzNlMyMzAuMTA1IDAgMTQ4LjIzNyAwem0zNi43MjEgMTk5LjkyOWMtMTAuNjYzIDAtMjAuMzgtNC4wMTItMjcuNzU3LTEwLjU5My41NDggMTMuNjggMi4zNTcgMzIuMDM4IDcuODY4IDQxLjloLTMzLjY2NmM1LjUxMS05Ljg2MSA3LjMyLTI4LjIxOSA3Ljg2Ny00MS44OTctNy4zNzcgNi41NzktMTcuMDkzIDEwLjU5LTI3Ljc1NiAxMC41OS0yMy4wNTUgMC00MS43NDQtMTguNjktNDEuNzQ0LTQxLjc0NiAwLTIxLjY4NSAxNi41MzMtMzkuNTAyIDM3LjY4MS00MS41NDVhNDEuODY1IDQxLjg2NSAwIDAgMS0xLjAxOS05LjE1YzAtMjMuMDU2IDE4LjY4OS00MS43NDUgNDEuNzQ2LTQxLjc0NSAyMy4wNTUgMCA0MS43NDQgMTguNjg5IDQxLjc0NCA0MS43NDUgMCAzLjE0Mi0uMzU4IDYuMTk4LTEuMDE3IDkuMTQyIDIxLjIwMiAxLjk5IDM3Ljc5NiAxOS44MyAzNy43OTYgNDEuNTU0LjAwMSAyMy4wNTQtMTguNjg4IDQxLjc0NS00MS43NDMgNDEuNzQ1eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==
-[nlhm-badge]: https://img.shields.io/badge/-NLHM-green.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTYuNDczIDI5Ni40NzMiPjxwYXRoIGQ9Ik0xNDguMjM3IDBDNjYuMzY4IDAgLjAwMSA2Ni4zNjcuMDAxIDE0OC4yMzZzNjYuMzY3IDE0OC4yMzYgMTQ4LjIzNiAxNDguMjM2YzgxLjg2NyAwIDE0OC4yMzQtNjYuMzY3IDE0OC4yMzQtMTQ4LjIzNlMyMzAuMTA1IDAgMTQ4LjIzNyAwem0zNi43MjEgMTk5LjkyOWMtMTAuNjYzIDAtMjAuMzgtNC4wMTItMjcuNzU3LTEwLjU5My41NDggMTMuNjggMi4zNTcgMzIuMDM4IDcuODY4IDQxLjloLTMzLjY2NmM1LjUxMS05Ljg2MSA3LjMyLTI4LjIxOSA3Ljg2Ny00MS44OTctNy4zNzcgNi41NzktMTcuMDkzIDEwLjU5LTI3Ljc1NiAxMC41OS0yMy4wNTUgMC00MS43NDQtMTguNjktNDEuNzQ0LTQxLjc0NiAwLTIxLjY4NSAxNi41MzMtMzkuNTAyIDM3LjY4MS00MS41NDVhNDEuODY1IDQxLjg2NSAwIDAgMS0xLjAxOS05LjE1YzAtMjMuMDU2IDE4LjY4OS00MS43NDUgNDEuNzQ2LTQxLjc0NSAyMy4wNTUgMCA0MS43NDQgMTguNjg5IDQxLjc0NCA0MS43NDUgMCAzLjE0Mi0uMzU4IDYuMTk4LTEuMDE3IDkuMTQyIDIxLjIwMiAxLjk5IDM3Ljc5NiAxOS44MyAzNy43OTYgNDEuNTU0LjAwMSAyMy4wNTQtMTguNjg4IDQxLjc0NS00MS43NDMgNDEuNzQ1eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==
-[plo-badge]: https://img.shields.io/badge/-PLO-green.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTYuNDczIDI5Ni40NzMiPjxwYXRoIGQ9Ik0xNDguMjM3IDBDNjYuMzY4IDAgLjAwMSA2Ni4zNjcuMDAxIDE0OC4yMzZzNjYuMzY3IDE0OC4yMzYgMTQ4LjIzNiAxNDguMjM2YzgxLjg2NyAwIDE0OC4yMzQtNjYuMzY3IDE0OC4yMzQtMTQ4LjIzNlMyMzAuMTA1IDAgMTQ4LjIzNyAwem0zNi43MjEgMTk5LjkyOWMtMTAuNjYzIDAtMjAuMzgtNC4wMTItMjcuNzU3LTEwLjU5My41NDggMTMuNjggMi4zNTcgMzIuMDM4IDcuODY4IDQxLjloLTMzLjY2NmM1LjUxMS05Ljg2MSA3LjMyLTI4LjIxOSA3Ljg2Ny00MS44OTctNy4zNzcgNi41NzktMTcuMDkzIDEwLjU5LTI3Ljc1NiAxMC41OS0yMy4wNTUgMC00MS43NDQtMTguNjktNDEuNzQ0LTQxLjc0NiAwLTIxLjY4NSAxNi41MzMtMzkuNTAyIDM3LjY4MS00MS41NDVhNDEuODY1IDQxLjg2NSAwIDAgMS0xLjAxOS05LjE1YzAtMjMuMDU2IDE4LjY4OS00MS43NDUgNDEuNzQ2LTQxLjc0NSAyMy4wNTUgMCA0MS43NDQgMTguNjg5IDQxLjc0NCA0MS43NDUgMCAzLjE0Mi0uMzU4IDYuMTk4LTEuMDE3IDkuMTQyIDIxLjIwMiAxLjk5IDM3Ljc5NiAxOS44MyAzNy43OTYgNDEuNTU0LjAwMSAyMy4wNTQtMTguNjg4IDQxLjc0NS00MS43NDMgNDEuNzQ1eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==
-
-[2-player]: https://img.shields.io/badge/-2-violet.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNNDM3LjAyIDMzMC45OGMtMjcuODgzLTI3Ljg4Mi02MS4wNzEtNDguNTIzLTk3LjI4MS02MS4wMThDMzc4LjUyMSAyNDMuMjUxIDQwNCAxOTguNTQ4IDQwNCAxNDggNDA0IDY2LjM5MyAzMzcuNjA3IDAgMjU2IDBTMTA4IDY2LjM5MyAxMDggMTQ4YzAgNTAuNTQ4IDI1LjQ3OSA5NS4yNTEgNjQuMjYyIDEyMS45NjItMzYuMjEgMTIuNDk1LTY5LjM5OCAzMy4xMzYtOTcuMjgxIDYxLjAxOEMyNi42MjkgMzc5LjMzMyAwIDQ0My42MiAwIDUxMmg0MGMwLTExOS4xMDMgOTYuODk3LTIxNiAyMTYtMjE2czIxNiA5Ni44OTcgMjE2IDIxNmg0MGMwLTY4LjM4LTI2LjYyOS0xMzIuNjY3LTc0Ljk4LTE4MS4wMnpNMjU2IDI1NmMtNTkuNTUxIDAtMTA4LTQ4LjQ0OC0xMDgtMTA4UzE5Ni40NDkgNDAgMjU2IDQwczEwOCA0OC40NDggMTA4IDEwOC00OC40NDkgMTA4LTEwOCAxMDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+
-[6-player]: https://img.shields.io/badge/-6-violet.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNNDM3LjAyIDMzMC45OGMtMjcuODgzLTI3Ljg4Mi02MS4wNzEtNDguNTIzLTk3LjI4MS02MS4wMThDMzc4LjUyMSAyNDMuMjUxIDQwNCAxOTguNTQ4IDQwNCAxNDggNDA0IDY2LjM5MyAzMzcuNjA3IDAgMjU2IDBTMTA4IDY2LjM5MyAxMDggMTQ4YzAgNTAuNTQ4IDI1LjQ3OSA5NS4yNTEgNjQuMjYyIDEyMS45NjItMzYuMjEgMTIuNDk1LTY5LjM5OCAzMy4xMzYtOTcuMjgxIDYxLjAxOEMyNi42MjkgMzc5LjMzMyAwIDQ0My42MiAwIDUxMmg0MGMwLTExOS4xMDMgOTYuODk3LTIxNiAyMTYtMjE2czIxNiA5Ni44OTcgMjE2IDIxNmg0MGMwLTY4LjM4LTI2LjYyOS0xMzIuNjY3LTc0Ljk4LTE4MS4wMnpNMjU2IDI1NmMtNTkuNTUxIDAtMTA4LTQ4LjQ0OC0xMDgtMTA4UzE5Ni40NDkgNDAgMjU2IDQwczEwOCA0OC40NDggMTA4IDEwOC00OC40NDkgMTA4LTEwOCAxMDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+
-[9-player]: https://img.shields.io/badge/-9-violet.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNNDM3LjAyIDMzMC45OGMtMjcuODgzLTI3Ljg4Mi02MS4wNzEtNDguNTIzLTk3LjI4MS02MS4wMThDMzc4LjUyMSAyNDMuMjUxIDQwNCAxOTguNTQ4IDQwNCAxNDggNDA0IDY2LjM5MyAzMzcuNjA3IDAgMjU2IDBTMTA4IDY2LjM5MyAxMDggMTQ4YzAgNTAuNTQ4IDI1LjQ3OSA5NS4yNTEgNjQuMjYyIDEyMS45NjItMzYuMjEgMTIuNDk1LTY5LjM5OCAzMy4xMzYtOTcuMjgxIDYxLjAxOEMyNi42MjkgMzc5LjMzMyAwIDQ0My42MiAwIDUxMmg0MGMwLTExOS4xMDMgOTYuODk3LTIxNiAyMTYtMjE2czIxNiA5Ni44OTcgMjE2IDIxNmg0MGMwLTY4LjM4LTI2LjYyOS0xMzIuNjY3LTc0Ljk4LTE4MS4wMnpNMjU2IDI1NmMtNTkuNTUxIDAtMTA4LTQ4LjQ0OC0xMDgtMTA4UzE5Ni40NDkgNDAgMjU2IDQwczEwOCA0OC40NDggMTA4IDEwOC00OC40NDkgMTA4LTEwOCAxMDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+
-[any-player]: https://img.shields.io/badge/-+-violet.svg?style=flat&colorA=grey&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNNDM3LjAyIDMzMC45OGMtMjcuODgzLTI3Ljg4Mi02MS4wNzEtNDguNTIzLTk3LjI4MS02MS4wMThDMzc4LjUyMSAyNDMuMjUxIDQwNCAxOTguNTQ4IDQwNCAxNDggNDA0IDY2LjM5MyAzMzcuNjA3IDAgMjU2IDBTMTA4IDY2LjM5MyAxMDggMTQ4YzAgNTAuNTQ4IDI1LjQ3OSA5NS4yNTEgNjQuMjYyIDEyMS45NjItMzYuMjEgMTIuNDk1LTY5LjM5OCAzMy4xMzYtOTcuMjgxIDYxLjAxOEMyNi42MjkgMzc5LjMzMyAwIDQ0My42MiAwIDUxMmg0MGMwLTExOS4xMDMgOTYuODk3LTIxNiAyMTYtMjE2czIxNiA5Ni44OTcgMjE2IDIxNmg0MGMwLTY4LjM4LTI2LjYyOS0xMzIuNjY3LTc0Ljk4LTE4MS4wMnpNMjU2IDI1NmMtNTkuNTUxIDAtMTA4LTQ4LjQ0OC0xMDgtMTA4UzE5Ni40NDkgNDAgMjU2IDQwczEwOCA0OC40NDggMTA4IDEwOC00OC40NDkgMTA4LTEwOCAxMDh6IiBmaWxsPSIjZmZmIi8+PC9zdmc+
+[d-and-b]: https://dandbpoker.com/
+[ddcfr-code]: https://github.com/rpSebastian/DDCFR
+[ddcfr-paper]: https://proceedings.iclr.cc/paper_files/paper/2024/hash/a89331e2ecbbd9d9618bc94717a91155-Abstract-Conference.html
+[decisionholdem]: https://github.com/AI-Decision/DecisionHoldem
+[decisionholdem-paper]: https://arxiv.org/abs/2201.11580
+[deep-cfr-code]: https://github.com/EricSteinberger/Deep-CFR
+[deep-cfr-paper]: https://arxiv.org/abs/1811.00164
+[deep-predictive-cfr]: https://arxiv.org/abs/2511.08174
+[deepholdem]: https://github.com/happypepper/DeepHoldem
+[deepstack]: https://www.deepstack.ai/
+[deepstack-leduc]: https://github.com/lifrordi/DeepStack-Leduc
+[deepstack-paper]: https://arxiv.org/abs/1701.01724
+[desktop-postflop]: https://github.com/b-inary/desktop-postflop
+[dickreuter]: https://github.com/dickreuter/Poker
+[douzero]: https://github.com/kwai/DouZero
+[dream-paper]: https://arxiv.org/abs/2006.10410
+[dto]: https://www.dtopoker.com/
+[eval7]: https://github.com/julianandrews/pyeval7
+[flopzilla]: https://www.flopzilla.com/
+[gg-policy]: https://ggpoker.com/network/security-ecology-policy/
+[gto-benchmark]: https://gtowizard.com/benchmarks/
+[gto-benchmark-paper]: https://arxiv.org/abs/2603.23660
+[gto-integrity]: https://gtowizard.com/game-integrity
+[gto-plus]: https://www.gtoplus.com/
+[gto-wizard]: https://gtowizard.com/
+[hand2note]: https://hand2note.com/
+[hendon-mob]: https://www.thehendonmob.com/
+[hibiscus-biscuit]: http://cleverpiggy.com/nlbot
+[holdem-manager]: https://www.holdemmanager.com/?lang=en
+[hrc]: https://www.holdemresources.net/
+[hyperparameter-schedules]: https://arxiv.org/abs/2404.09097
+[icmizer]: https://www.icmizer.com/
+[kaggle-poker]: https://www.kaggle.com/blog/game-arena-poker
+[landscape]: research/landscape-2026-12-26.md
+[libratus]: https://en.wikipedia.org/wiki/Libratus
+[libratus-paper]: https://arxiv.org/abs/1705.02955
+[license-text]: .github/LICENSE
+[mit-engine]: https://github.com/mitpokerbots/engine
+[mit-pokerbots]: https://pokerbots.org/
+[modern-poker-theory]: https://dandbpoker.com/collections/nlh/products/modern-poker-theory
+[monkersolver]: https://www.monkerware.com/solver.html
+[nfsp-code]: https://github.com/EricSteinberger/Neural-Fictitous-Self-Play
+[nfsp-paper]: https://arxiv.org/abs/1603.01121
+[open-spiel]: https://github.com/google-deepmind/open_spiel
+[open-spiel-evaluation]: https://github.com/google-deepmind/open_spiel/blob/master/open_spiel/python/algorithms/exploitability.py
+[openholdem]: https://github.com/OpenHoldem/openholdembot
+[parallel-cfr]: https://arxiv.org/abs/2605.19928
+[ph-evaluator]: https://github.com/HenryRLee/PokerHandEvaluator
+[phh-dataset]: https://github.com/uoftcprg/phh-dataset
+[phh-paper]: https://arxiv.org/abs/2312.11753
+[phh-standard]: https://github.com/uoftcprg/phh-std
+[piosolver]: https://piosolver.com/
+[pluribus]: https://noambrown.com/
+[pluribus-paper]: https://doi.org/10.1126/science.aay2400
+[pluribus-reproduction]: https://github.com/SihanLv/Pluribus
+[poker-eval]: https://www.codeproject.com/articles/Fast-Texas-Holdem-Hand-Evaluation-and-Analysis
+[poker-odds]: https://github.com/CookPete/poker-odds
+[pokerbench]: https://github.com/pokerllm/pokerbench
+[pokerbench-data]: https://huggingface.co/datasets/RZ412/PokerBench
+[pokerbench-paper]: https://arxiv.org/abs/2501.08328
+[pokergo]: https://www.pokergo.com/about
+[pokergpt]: https://arxiv.org/abs/2401.06781
+[pokerkit]: https://github.com/uoftcprg/pokerkit
+[pokerkit-docs]: https://pokerkit.readthedocs.io/en/stable/
+[pokerregion]: https://github.com/pokerregion/poker
+[pokerrl]: https://github.com/EricSteinberger/PokerRL
+[pokerskill]: https://github.com/lbn187/PokerSkill
+[pokerskill-paper]: https://arxiv.org/abs/2605.30094
+[pokertracker]: https://www.pokertracker.com/products/PT4/
+[pokr-benchmark]: https://pokerbench.org/
+[postflop-solver]: https://github.com/b-inary/postflop-solver
+[primedope]: https://www.primedope.com/about/
+[quickodds]: https://github.com/sangaman/quickodds
+[rebel]: https://github.com/facebookresearch/rebel
+[rlcard]: https://github.com/datamllab/rlcard
+[rlcard-paper]: https://arxiv.org/abs/1910.04376
+[run-it-once]: https://www.runitonce.com/
+[rust-poker]: https://github.com/kmurf1999/rust_poker
+[sartre]: https://web.archive.org/web/20180130155605/https://www.cs.auckland.ac.nz/poker/
+[sd-cfr-paper]: https://arxiv.org/abs/1901.07621
+[section-agents]: #agents
+[section-benchmarks]: #benchmarks-and-competitions
+[section-community]: #community-and-media
+[section-contributing]: #contributing
+[section-credits]: #credits
+[section-data]: #data-and-formats
+[section-engines]: #engines-and-environments
+[section-equity]: #hand-evaluation-and-equity
+[section-games]: #games-and-rules
+[section-integrity]: #integrity-and-policies
+[section-learning]: #learning-and-practice
+[section-license]: #license
+[section-operations]: #operations-and-economics
+[section-review]: #review-and-analysis
+[section-solvers]: #solvers-and-solutions
+[section-theory]: #theory-and-strategy
+[sharingan]: https://github.com/markokraemer/poker-sharingan
+[sharingan-weights]: https://huggingface.co/markokraemer/sharingan-2
+[simple-poker]: https://simplepoker.com/
+[spingpt]: https://arxiv.org/abs/2509.22387
+[stars-policy]: https://www.pokerstars.com/poker/room/prohibited/
+[stratformer]: https://arxiv.org/abs/2604.25796
+[student-of-games]: https://arxiv.org/abs/2112.03178
+[supremus]: https://arxiv.org/abs/2007.10442
+[tda-rules]: https://www.pokertda.com/poker-tda-rules/
+[texassolver]: https://github.com/bupticybee/TexasSolver
+[texassolver-gpu]: https://bupticybee.github.io/texassolver_gpu_page/
+[toronto]: https://uoftcprg.com/publications/
+[two-plus-two]: https://forumserver.twoplustwo.com/
+[upswing]: https://upswingpoker.com/lab-2-sneak-peek/
+[vals-poker]: https://vals-ai.com/benchmarks/poker_agent
+[wasm-postflop]: https://github.com/b-inary/wasm-postflop
+[when-not-to-exploit]: https://arxiv.org/abs/2612.08993
