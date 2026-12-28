@@ -66,6 +66,7 @@ A curated directory of resources for players, researchers, and developers: rules
 - [Poker-Eval article][poker-eval] — Historical implementation article about fast Hold’em hand evaluation.
 - [Poker Odds][poker-odds] — JavaScript hand evaluation and odds calculation library.
 - [rust_poker][rust-poker] — Rust library for hand evaluation, indexing, and exact or sampled range equity; MIT.
+- [Texas Hold’em odds data][holdem-odds-data] — CSV reference tables: equity of all 169 starting hands against 1, 2, 5, and 8 random opponents, final-hand probabilities, and drawing odds by outs; Hold’em only, multiway equities are simulated and rounded to one decimal; CC BY 4.0.
 
 ## Solvers and solutions
 
@@ -252,6 +253,7 @@ Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [lic
 [hand2note]: https://hand2note.com/
 [hendon-mob]: https://www.thehendonmob.com/
 [hibiscus-biscuit]: http://cleverpiggy.com/nlbot
+[holdem-odds-data]: https://github.com/peterlingame-ux/texas-holdem-odds-data
 [holdem-manager]: https://www.holdemmanager.com/?lang=en
 [hrc]: https://www.holdemresources.net/
 [hyperparameter-schedules]: https://arxiv.org/abs/2404.09097
