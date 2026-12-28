@@ -145,6 +145,7 @@ Implementations, released strategies, and research systems have different access
 ### Benchmarks
 
 - [GTO Wizard Benchmark][gto-benchmark] — Heads-up evaluation against a specialist reference agent with variance reduction; V1 closed on 18 December 2026; final results and [methodology][gto-benchmark-paper] remain available.
+- [heads-up-bench][heads-up-bench] — Local command-line benchmark for heads-up no-limit bots in any language against a bot trained by self-play, with the luck of the board removed and an expected-value loss for every decision; 200 big blinds deep only, and the reference bot is not a solver.
 - [Kaggle Game Arena][kaggle-poker] — Tool-free heads-up language-model cross-play with duplicate deals and published evaluation methodology.
 - [PokerBench][pokerbench] — AAAI 2025 solver-labeled decision benchmark with a public dataset; see the [paper][pokerbench-paper] for evaluation scope.
 - [Pokr AI benchmark][pokr-benchmark] — Separate composite-quiz suite with stored strategy-quality and expected-value scoring; independent of the AAAI PokerBench project.
@@ -250,6 +251,7 @@ Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [lic
 [gto-plus]: https://www.gtoplus.com/
 [gto-wizard]: https://gtowizard.com/
 [hand2note]: https://hand2note.com/
+[heads-up-bench]: https://github.com/lxsolutions/heads-up-bench
 [hendon-mob]: https://www.thehendonmob.com/
 [hibiscus-biscuit]: http://cleverpiggy.com/nlbot
 [holdem-manager]: https://www.holdemmanager.com/?lang=en
