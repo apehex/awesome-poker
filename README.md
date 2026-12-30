@@ -73,6 +73,7 @@ Solvers calculate strategies for specified rules, ranges, and action trees; solu
 
 ### Open-source implementations
 
+- [ICM Preflop Solver][icm-preflop-solver] — Browser-based ICM push/fold solver and MTT hand-review grader for 2–9 players, with Bubble Factor matrix, node locking and resteal mode; MIT, zero network requests. Push/fold and resteal only: no postflop play, no future-game simulation, multiway is approximate, not intended for real-time play.
 - [postflop-solver][postflop-solver] — Rust postflop solving library with [browser][wasm-postflop] and [desktop][desktop-postflop] interfaces; AGPL; development suspended in October 2023.
 - [TexasSolver][texassolver] — C++ solver for Hold’em and short deck with strategy export; repository declares AGPL-3.0.
 
@@ -165,6 +166,7 @@ Implementations, released strategies, and research systems have different access
 
 - [Hand2Note][hand2note] — Proprietary hand database, replay, and statistical analysis software, including population-analysis workflows.
 - [Holdem Manager 3][holdem-manager] — Proprietary hand tracking, replay, reports, and HUD software.
+- [Poker Hand History Analyzer][poker-hand-history-analyzer] — Browser-local hand-history database and post-session leak analyzer for PokerStars, GGPoker, ACR/WPN, CoinPoker and PokerNow exports; MIT, zero network requests. Post-session study only, not a live HUD; all-in EV does not split side pots and rake is not modelled.
 - [PokerTracker 4][pokertracker] — Proprietary hand-history database with replay, statistics, leak finding, and HUD features.
 - [QuickOdds][quickodds] — Open-source hand-history scraping and street-by-street odds analysis project.
 
@@ -255,6 +257,7 @@ Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [lic
 [holdem-manager]: https://www.holdemmanager.com/?lang=en
 [hrc]: https://www.holdemresources.net/
 [hyperparameter-schedules]: https://arxiv.org/abs/2404.09097
+[icm-preflop-solver]: https://github.com/Kuldar-K/icm-preflop-solver
 [icmizer]: https://www.icmizer.com/
 [kaggle-poker]: https://www.kaggle.com/blog/game-arena-poker
 [landscape]: research/landscape-2026-12-26.md
@@ -280,6 +283,7 @@ Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [lic
 [pluribus-paper]: https://doi.org/10.1126/science.aay2400
 [pluribus-reproduction]: https://github.com/SihanLv/Pluribus
 [poker-eval]: https://www.codeproject.com/articles/Fast-Texas-Holdem-Hand-Evaluation-and-Analysis
+[poker-hand-history-analyzer]: https://github.com/Kuldar-K/poker-hand-history-analyzer
 [poker-odds]: https://github.com/CookPete/poker-odds
 [pokerbench]: https://github.com/pokerllm/pokerbench
 [pokerbench-data]: https://huggingface.co/datasets/RZ412/PokerBench
