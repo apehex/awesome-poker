@@ -65,6 +65,7 @@ A curated directory of resources for players, researchers, and developers: rules
 - [PH Evaluator][ph-evaluator] — Efficient hand-ranking implementation with seven-card and Omaha support.
 - [Poker-Eval article][poker-eval] — Historical implementation article about fast Hold’em hand evaluation.
 - [Poker Odds][poker-odds] — JavaScript hand evaluation and odds calculation library.
+- [Poker Spot Lab equity calculator][poker-spot-lab-equity] — Free browser Hold'em equity calculator: hand or range against hand or range, exact enumeration, shareable links; no account.
 - [rust_poker][rust-poker] — Rust library for hand evaluation, indexing, and exact or sampled range equity; MIT.
 
 ## Solvers and solutions
@@ -172,6 +173,7 @@ Implementations, released strategies, and research systems have different access
 
 - [D&B Poker][d-and-b] — Publisher of strategy, mixed-game, tournament, and mental-game books and learning material.
 - [DTO][dto] — Proprietary cash and tournament strategy exploration and practice tools.
+- [Poker Spot Lab][poker-spot-lab] — Browser practice tool for 6-max No-Limit Hold'em cash games at 100bb: play hands from preflop to river with each decision rated against its own solver; free daily hands, paid plan for unlimited play.
 - [Run It Once][run-it-once] — Coaching, play-and-explain videos, community discussion, and training across several formats.
 - [Upswing][upswing] — Strategy courses and guided learning, including the Lab curriculum.
 
@@ -281,6 +283,8 @@ Dedicated to the public domain under [CC0 1.0][cc0]. See the repository’s [lic
 [pluribus-reproduction]: https://github.com/SihanLv/Pluribus
 [poker-eval]: https://www.codeproject.com/articles/Fast-Texas-Holdem-Hand-Evaluation-and-Analysis
 [poker-odds]: https://github.com/CookPete/poker-odds
+[poker-spot-lab]: https://pokerspotlab.com
+[poker-spot-lab-equity]: https://pokerspotlab.com/tools/poker-equity-calculator
 [pokerbench]: https://github.com/pokerllm/pokerbench
 [pokerbench-data]: https://huggingface.co/datasets/RZ412/PokerBench
 [pokerbench-paper]: https://arxiv.org/abs/2501.08328
